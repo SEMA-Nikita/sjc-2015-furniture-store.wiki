@@ -1,0 +1,1 @@
+![Furniture store model](https://github.com/SEMA-Nikita/sjc-2015-furniture-store/blob/master/docs/Furniture_store_model.png)
