@@ -1,0 +1,1 @@
+![](https://github.com/SEMA-Nikita/sjc-2015-furniture-store/blob/master/docs/Furniture_shop_use_cases.jpg)
